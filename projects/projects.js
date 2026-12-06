@@ -1,11 +1,11 @@
 let background = document.querySelector("#couch");
 
 var paths = [
-  "../images/couch/couch1.png",
-  "../images/couch/couch2.png",
-  "../images/couch/couch3.png",
-  "../images/couch/couch2.png",
-  "../images/couch/couch1.png",
+  "../images/couch/couch1.webp",
+  "../images/couch/couch2.webp",
+  "../images/couch/couch3.webp",
+  "../images/couch/couch2.webp",
+  "../images/couch/couch1.webp",
 ];
 
 //initial blink
