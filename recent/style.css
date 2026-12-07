@@ -47,11 +47,13 @@
   grid-column-end: 5;
   grid-row-start: 1;
   grid-row-end: 7;
+  padding-top: 20px;
+  vertical-align: top;
 }
 
 #laptop-box {
   grid-column-start: 1;
-  grid-column-end: 4;
+  grid-column-end: 3;
   grid-row-start: 4;
   margin-left: 50px;
   z-index: 1;
@@ -112,4 +114,9 @@
 
 .film {
   width: 200px;
+}
+
+#laptop2,
+#laptop3 {
+  visibility: hidden;
 }
