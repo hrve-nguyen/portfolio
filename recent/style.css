@@ -110,6 +110,7 @@
 #animation-box div p a:hover {
   margin: 0px;
   text-decoration: none;
+  cursor: pointer;
 }
 
 .film {
@@ -119,4 +120,8 @@
 #laptop2,
 #laptop3 {
   visibility: hidden;
+}
+
+#laptop1:hover {
+  cursor: pointer;
 }

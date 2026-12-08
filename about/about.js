@@ -48,3 +48,33 @@ let changeImage = function () {
     index = 0;
   }
 };
+
+// timelapse
+function pause(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+let harveyImages = document.querySelectorAll(".harvey-timelapse");
+
+setTimeout(() => {
+  animate_harvey();
+}, 1000);
+
+let animation_time = 200;
+async function animate_harvey() {
+  for (let i = 1; i < harveyImages.length; i++) {
+    harveyImages[i].style.visibility = "visible";
+    await pause(animation_time);
+  }
+  await pause(animation_time * 9);
+  deanimate_harvey();
+}
+
+async function deanimate_harvey() {
+  for (let i = harveyImages.length - 1; i > 0; i--) {
+    harveyImages[i].style.visibility = "hidden";
+    await pause(animation_time);
+  }
+  await pause(animation_time * 9);
+  animate_harvey();
+}

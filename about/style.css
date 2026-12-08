@@ -135,7 +135,7 @@ a:hover {
   padding-top: 5%;
   padding-left: 15%;
   flex-direction: column;
-  margin-left: auto;
+  /* margin-left: auto; */
   overflow: hidden;
   height: 100%;
   justify-content: space-between;
@@ -145,10 +145,22 @@ a:hover {
   color: var(--red);
   line-height: 150%;
   font-size: clamp(10px, 1.2vw, 22px);
-  padding-right: 3%;
+  padding-left: 30%;
 }
 .footer {
   margin-left: auto;
   content: url("../images/bunnies.png");
-  width: min(40vw, 450px);
+  width: min(20vw, 450px);
+}
+
+.harvey-timelapse {
+  position: absolute;
+  right: 3%;
+  top: 25%;
+  width: 40%;
+  visibility: hidden;
+}
+
+#harvey_1 {
+  visibility: visible;
 }
