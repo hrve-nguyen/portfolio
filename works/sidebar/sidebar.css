@@ -1,0 +1,28 @@
+.sidebar {
+  width: 100%;
+  height: 100vh;
+  background-color: var(--sidebar-bg, var(--cream));
+  font-family: Inconsolata;
+}
+
+#sidebar-container {
+  width: 20%;
+}
+
+#sidebar-list {
+  list-style-type: none;
+}
+
+#sidebar-list li {
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+#sidebar-list li:hover {
+  text-decoration: underline;
+}
+
+#sidebar-list li a {
+  text-decoration: none;
+  color: var(--sidebar-text, var(--cream));
+}

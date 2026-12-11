@@ -1,0 +1,84 @@
+:root {
+  /* --background: #0a0c1d;
+  --text: hsla(189, 65%, 82%, 0.792); */
+  /* --red: #443c3d;
+  --text: #e2d8cc;
+  --blue: #0c492f; */
+
+  --background: white;
+  --text: rgb(0, 0, 0);
+  --red: white;
+}
+
+* {
+  margin: 0px;
+}
+
+body {
+  display: flex;
+  --sidebar-bg: var(--background);
+  --sidebar-text: var(--text);
+}
+
+p {
+  font-family: Inconsolata;
+  color: var(--text);
+}
+
+h2 {
+  font-family: Hanken Grotesk;
+  color: var(--text);
+}
+#content {
+  display: grid;
+  grid-template-rows: 20% 50% auto;
+  width: 100%;
+  gap: 0px;
+  background-color: var(--background);
+}
+
+#info-card {
+  grid-row: 1/2;
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: max-content max-content;
+  min-height: 300px;
+  padding: 30px;
+  width: 40%;
+  justify-self: right;
+}
+
+#heading,
+#materials {
+  border: 2px solid var(--text);
+  padding: 20px;
+  background-color: var(--red);
+}
+#heading {
+  font-size: 1.75rem;
+  border-right: none;
+}
+
+#description {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  border: 2px solid var(--text);
+  border-top: none;
+  padding: 20px;
+  background-color: var(--red);
+}
+
+#main {
+  grid-row: 2/3;
+  text-align: center;
+  align-items: flex-start;
+  align-self: flex-start;
+  margin-top: 5%;
+  display: flex;
+  flex-direction: column;
+}
+
+#transmission {
+  width: 55%;
+  border: var(--text) 3px solid;
+}
