@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gingham-lamp</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../sidebar/sidebar.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="sidebar-container"></div>
+    <div id="content">
+        <div id="info-card">
+            <h2 id="heading">Gingham Lamp</h2>
+            <p id="materials">canvas, gingham, aluminum lamp post, wire</p>
+            <p id="description">built around a base sourced from the street. draped fabric to construct the shade with a
+                wire base. detailed with gingham edges and motifs</p>
+        </div>
+        <div id="bottom-right"><img class="pear-img" src="../../images/gingham-lamp/gingham-lamp-3.png" /></div>
+        <div id="main"><img class="pear-img" src="../../images/gingham-lamp/gingham-lamp-2.png" /></div>
+        <div id="bottom-left"><img class="pear-img" src="../../images/gingham-lamp/gingham-lamp-1.png" /></div>
+
+    </div>
+    </div>
+    <script>
+        fetch('../sidebar/sidebar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('sidebar-container').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

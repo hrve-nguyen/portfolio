@@ -6,11 +6,12 @@
 
 #directory ul {
   list-style-type: none;
-  padding-left: 100px;
+  padding-left: 30px;
   padding-right: 100px;
   padding-top: 20px;
   padding-bottom: 50px;
   border: 4px solid #7e1c1c;
+  background-color: #7e1c1c;
 }
 
 #directory ul li a {
@@ -18,6 +19,7 @@
   text-decoration: none;
   font-family: Inconsolata;
   font-size: 1.5em;
+  color: white;
 }
 
 #directory ul li {
@@ -26,4 +28,6 @@
 
 #directory ul li a:hover {
   text-decoration: underline;
+  color: #7e1c1c;
+  background-color: white;
 }

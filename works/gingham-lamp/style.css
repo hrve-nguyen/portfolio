@@ -1,0 +1,117 @@
+:root {
+  /* --background: #0a0c1d;
+  --text: hsla(189, 65%, 82%, 0.792); */
+  /* --red: #443c3d;
+  --text: #e2d8cc;
+  --blue: #0c492f; */
+
+  --background: #000000d6;
+  --text: rgb(227, 216, 203);
+  --red: #0a0a0bbe;
+}
+
+* {
+  margin: 0px;
+  background-color: var(--background);
+}
+
+body {
+  display: flex;
+  --sidebar-bg: var(--background);
+  --sidebar-text: var(--text);
+  /* background-color: var(--background); */
+}
+
+p {
+  font-family: Inconsolata;
+  color: var(--text);
+}
+
+h2 {
+  font-family: Hanken Grotesk;
+  color: var(--text);
+}
+#content {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  width: 100%;
+  gap: 0px;
+  background-color: var(--background);
+  padding-bottom: 20px;
+  grid-template-rows: max-content max-content;
+}
+
+#info-card {
+  grid-column: 2/3;
+  grid-row: 1/2;
+  display: grid;
+  grid-template-columns: 40% 60%;
+  padding-top: 30px;
+  grid-template-rows: max-content auto;
+  padding-left: 0px;
+  width: 100% - 30px;
+  padding-right: 15px;
+}
+
+#heading,
+#materials {
+  border: 2px solid var(--text);
+  padding: 20px;
+  background-color: var(--red);
+}
+#heading {
+  font-size: 1.75rem;
+  border-right: none;
+}
+
+#description {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  border: 2px solid var(--text);
+  border-top: none;
+  padding: 20px;
+  padding-bottom: none;
+  background-color: var(--red);
+}
+
+#images {
+  grid-column-start: 1;
+  grid-row-start: 1;
+  background-color: transparent;
+}
+
+#main {
+  grid-column: 1/2;
+  grid-row: 1/1;
+  text-align: center;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+#bottom-left {
+  grid-column: 1/2;
+  grid-row: 2/3;
+  align-items: center;
+  text-align: center;
+}
+#bottom-right {
+  grid-column: 2/3;
+  grid-row: 2/3;
+  margin-right: 20px;
+}
+
+#bottom-left,
+#main {
+  margin-left: 20px;
+}
+
+.pear-img {
+  width: 100%;
+  background-color: var(--red);
+  border: 2px solid var(--text);
+  /* border: 3px solid var(--text); */
+}
