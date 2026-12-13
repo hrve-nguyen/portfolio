@@ -12,7 +12,7 @@
 
 html {
   font-family: Pixelify Sans;
-  background-image: url(../images/harvey_dot2.png);
+  background-image: url(../images/page-backgrounds/harvey_dot2.png);
   background-size: contain;
   background-position: center bottom;
   background-repeat: no-repeat;
@@ -146,11 +146,6 @@ a:hover {
   line-height: 150%;
   font-size: clamp(10px, 1.2vw, 22px);
   padding-left: 30%;
-}
-.footer {
-  margin-left: auto;
-  content: url("../images/bunnies.png");
-  width: min(20vw, 450px);
 }
 
 .harvey-timelapse {

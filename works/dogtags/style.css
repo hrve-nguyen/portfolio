@@ -73,7 +73,6 @@ h2 {
 
 #heading,
 #materials {
-  border: 2px solid var(--text);
   padding: 20px;
   background-color: var(--red);
 }
@@ -85,10 +84,16 @@ h2 {
 #description {
   grid-column-start: 1;
   grid-column-end: 3;
-  border: 2px solid var(--text);
   border-top: none;
   padding: 20px;
   background-color: var(--red);
+}
+
+#materials {
+  border-left: none;
+  text-wrap: balance;
+  text-align: right;
+  align-self: center;
 }
 
 #images {
@@ -99,7 +104,6 @@ h2 {
 
 .pear-img {
   background-color: var(--red);
-  border: 2px solid var(--text);
 }
 
 #left {

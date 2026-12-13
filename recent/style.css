@@ -113,17 +113,6 @@
   transform: translateY(-8px);
 }
 
-#animation-box div p a {
-  margin: 0px;
-  text-decoration: underline;
-}
-
-#animation-box div p a:hover {
-  margin: 0px;
-  text-decoration: none;
-  cursor: pointer;
-}
-
 .film {
   width: 200px;
 }

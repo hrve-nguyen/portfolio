@@ -57,7 +57,6 @@ h2 {
 
 #heading,
 #materials {
-  border: 2px solid var(--text);
   padding: 20px;
   background-color: var(--red);
 }
@@ -65,11 +64,15 @@ h2 {
   font-size: 1.75rem;
   border-right: none;
 }
+#materials {
+  border-left: none;
+  text-wrap: balance;
+  text-align: right;
+}
 
 #description {
   grid-column-start: 1;
   grid-column-end: 3;
-  border: 2px solid var(--text);
   border-top: none;
   padding: 20px;
   padding-bottom: none;
@@ -103,7 +106,7 @@ h2 {
 #bottom-right {
   grid-column: 2/3;
   grid-row: 2/3;
-  margin-right: 20px;
+  margin-right: 30px;
 }
 
 #bottom-left,
@@ -111,9 +114,27 @@ h2 {
   margin-left: 20px;
 }
 
+#main img {
+  border-bottom: none;
+}
 .pear-img {
   width: 100%;
   background-color: var(--red);
-  border: 2px solid var(--text);
+  border: 1px dotted var(--text);
   /* border: 3px solid var(--text); */
+}
+
+#bottom-left img {
+  border-left: none;
+  border-bottom: none;
+}
+
+#bottom-right img {
+  border-right: none;
+  border-bottom: none;
+}
+
+#main img {
+  border-left: none;
+  border-top: none;
 }

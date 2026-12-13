@@ -4,16 +4,16 @@ const text = document.querySelector("#caption");
 const changeButton = document.querySelector("#change");
 
 const images = [
-  "../images/pic1.jpeg",
-  "../images/pic4.jpeg",
-  "../images/pic5.jpeg",
-  "../images/pic9.jpeg",
-  "../images/pic3.jpeg",
-  "../images/pic6.jpeg",
-  "../images/pic2.jpeg",
-  "../images/pic7.jpeg",
-  "../images/pic8.jpeg",
-  "../images/pic10.jpeg",
+  "../images/about-tv/pic1.jpeg",
+  "../images/about-tv/pic4.jpeg",
+  "../images/about-tv/pic5.jpeg",
+  "../images/about-tv/pic9.jpeg",
+  "../images/about-tv/pic3.jpeg",
+  "../images/about-tv/pic6.jpeg",
+  "../images/about-tv/pic2.jpeg",
+  "../images/about-tv/pic7.jpeg",
+  "../images/about-tv/pic8.jpeg",
+  "../images/about-tv/pic10.jpeg",
 ];
 
 const captions = [

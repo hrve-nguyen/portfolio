@@ -53,8 +53,13 @@ h2 {
 
 #heading,
 #materials {
-  border: 2px solid var(--text);
   padding: 20px;
+}
+
+#materials {
+  border-left: none;
+  text-wrap: balance;
+  text-align: right;
 }
 #heading {
   font-size: 1.75rem;
@@ -64,7 +69,6 @@ h2 {
 #description {
   grid-column-start: 1;
   grid-column-end: 3;
-  border: 2px solid var(--text);
   border-top: none;
   padding: 20px;
 }
@@ -81,5 +85,5 @@ h2 {
 
 #transmission {
   width: 55%;
-  border: var(--text) 3px solid;
+  border: var(--text) 1px dotted;
 }

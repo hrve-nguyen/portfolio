@@ -39,28 +39,40 @@ h2 {
   grid-template-columns: 40% 60%;
   grid-template-rows: max-content max-content;
   padding-bottom: 20px;
-  padding-right: 20px;
+  padding-right: 30px;
   padding-top: 20px;
 }
 
 #heading,
 #materials {
-  border: 2px solid var(--light-blue);
   padding: 20px;
   background-color: var(--red);
+  border: 1px dotted var(--light-blue);
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
 }
 #heading {
   font-size: 1.75rem;
   border-right: none;
+  border-left: 1px dotted var(--light-blue);
+}
+
+#materials {
+  border-right: 1px dotted var(--light-blue);
+  border-left: none;
+  text-wrap: balance;
+  text-align: right;
 }
 
 #description {
   grid-column-start: 1;
   grid-column-end: 3;
-  border: 2px solid var(--light-blue);
   border-top: none;
   padding: 20px;
   background-color: var(--red);
+  border: 1px dotted var(--light-blue);
+  border-top: none;
 }
 
 #images {
@@ -79,7 +91,7 @@ h2 {
   width: 70%;
   background-color: var(--red);
   padding: 10px;
-  border: 2px solid var(--light-blue);
+  border: 1px dotted var(--light-blue);
 }
 #main img {
   margin-top: 20px;
