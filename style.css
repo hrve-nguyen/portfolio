@@ -83,3 +83,11 @@ html {
   pointer-events: none;
   z-index: 0;
 }
+
+.lambs {
+  visibility: hidden;
+}
+
+.lambs:first-child {
+  visibility: visible;
+}
