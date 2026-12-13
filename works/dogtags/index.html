@@ -29,11 +29,12 @@
                 <p id="description">keychain attachments from a hardware store in Taipei. each animal represents a trait
                     of
                     the person they were gifted to.</p>
-            </div><img class="pear-img" src="../../images/dogtags/dogtags-1.png" />
+                <img class="pear-img" src="../../images/dogtags/dogtags-2.png" />
+                <img class="pear-img" src="../../images/dogtags/dogtags-3.png" />
+            </div>
         </div>
-        <div id="main"> <img class="pear-img" src="../../images/dogtags/dogtags-2.png" />
-            <img class="pear-img" src="../../images/dogtags/dogtags-3.png" />
-            <img class="pear-img" src="../../images/dogtags/dogtags-4.png" />
+        <div id="left"> <img class="pear-img" src="../../images/dogtags/dogtags-1.png" />
+            <img class="pear-img" src="../../images/dogtags/dogtags-2.png" />
         </div>
     </div>
     </div>
@@ -43,6 +44,14 @@
             .then(data => {
                 document.getElementById('sidebar-container').innerHTML = data;
             });
+    </script>
+    <script>
+        document.querySelectorAll('#left img').forEach(img => {
+            const apply = () => {
+                img.style.flexGrow = img.naturalHeight / img.naturalWidth;
+            };
+            img.complete ? apply() : img.addEventListener('load', apply);
+        });
     </script>
 </body>
 

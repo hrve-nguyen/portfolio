@@ -19,7 +19,6 @@ body {
   --sidebar-bg: var(--background);
   --sidebar-text: var(--text);
 }
-
 p {
   font-family: Inconsolata;
   color: var(--text);
@@ -30,9 +29,12 @@ h2 {
   color: var(--text);
 }
 #content {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  align-self: flex-start;
   display: grid;
   grid-template-rows: 20% 50% auto;
-  width: 100%;
   gap: 0px;
   background-color: var(--background);
 }

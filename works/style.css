@@ -18,7 +18,7 @@
   color: black;
   text-decoration: none;
   font-family: Inconsolata;
-  font-size: 1.5em;
+  font-size: 1em;
   color: white;
 }
 
@@ -30,4 +30,27 @@
   text-decoration: underline;
   color: #7e1c1c;
   background-color: white;
+}
+
+ul h2,
+ul p {
+  color: white;
+  font-family: Inconsolata;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+
+ul {
+  position: relative;
+}
+
+#ascii {
+  color: white;
+  padding: 0px;
+  margin: 0px;
+  position: absolute;
+  left: 70px;
+  bottom: 10px;
+  user-select: none;
+  pointer-events: none;
 }

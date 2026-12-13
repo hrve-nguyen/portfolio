@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>laptop-case</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../sidebar/sidebar.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="sidebar-container"></div>
+
+    <div id="canvas">
+        <img class="canvas-item item-1" src="../../images/work-sketches/work-sketch-1.jpg">
+        <img class="canvas-item item-2" src="../../images/work-sketches/work-sketch-2.jpg">
+        <img class="canvas-item item-3" src="../../images/work-sketches/work-sketch-3.jpg">
+        <img class="canvas-item item-4" src="../../images/work-sketches/work-sketch-4.jpg">
+        <img class="canvas-item item-5" src="../../images/work-sketches/work-sketch-5.jpg">
+        <img class="canvas-item item-6" src="../../images/work-sketches/work-sketch-6.jpg">
+        <img class="canvas-item item-7" src="../../images/work-sketches/work-sketch-7.jpg">
+        <img class="canvas-item item-8" src="../../images/work-sketches/work-sketch-8.jpg">
+        <img class="canvas-item item-9" src="../../images/work-sketches/work-sketch-9.jpg">
+        <img class="canvas-item item-10" src="../../images/work-sketches/work-sketch-10.jpg">
+        <img class="canvas-item item-11" src="../../images/work-sketches/work-sketch-11.jpg">
+        <img class="canvas-item item-12" src="../../images/work-sketches/work-sketch-12.jpg">
+    </div>
+    <div id="info-card">
+        <h2 id="heading">Work Sketches</h2>
+        <p id="materials">sticky notes, pen</p>
+        <p id="description">a collection of sketches drawn at work from the months of june to august</p>
+    </div>
+
+    <script>
+        fetch('../sidebar/sidebar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('sidebar-container').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

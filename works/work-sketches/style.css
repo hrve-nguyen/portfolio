@@ -1,0 +1,152 @@
+:root {
+  /* --background: #0a0c1d;
+  --text: hsla(189, 65%, 82%, 0.792); */
+  /* --red: #443c3d;
+  --text: #e2d8cc;
+  --blue: #0c492f; */
+
+  --background: rgb(7, 7, 47);
+  --text: rgb(241, 192, 112);
+  --red: rgb(0, 0, 0);
+}
+
+* {
+  margin: 0px;
+  background-color: var(--background);
+}
+
+body {
+  display: flex;
+  --sidebar-bg: var(--background);
+  --sidebar-text: var(--text);
+}
+
+p {
+  font-family: Inconsolata;
+  color: var(--text);
+}
+
+h2 {
+  font-family: Hanken Grotesk;
+  color: var(--text);
+}
+
+#info-card {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: max-content max-content;
+  width: 25%;
+  position: absolute;
+  right: 20px;
+  top: 0;
+  z-index: 2;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+#heading,
+#materials {
+  border: 2px solid var(--text);
+  padding: 20px;
+}
+#heading {
+  font-size: 1.75rem;
+  border-right: none;
+}
+
+#description {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  border: 2px solid var(--text);
+  border-top: none;
+  padding: 20px;
+}
+
+#canvas {
+  position: relative;
+  width: 60%;
+  height: 85vh;
+  z-index: 1;
+  margin-top: 10vh;
+}
+
+.canvas-item {
+  position: absolute;
+  height: auto;
+  display: block;
+  /* border: 4px rgb(240, 226, 180) solid; */
+}
+
+.item-1 {
+  top: 20%;
+  left: 15%;
+  width: 15vw;
+  z-index: 2;
+}
+
+.item-2 {
+  top: 35%;
+  left: 2%;
+  height: 15vw;
+  z-index: 1;
+}
+.item-3 {
+  top: 73%;
+  left: 45%;
+  width: 15vw;
+  z-index: 1;
+}
+.item-4 {
+  top: 60%;
+  left: 7%;
+  width: 15vw;
+  z-index: 3;
+}
+.item-5 {
+  top: 55%;
+  left: 60%;
+  width: 15vw;
+  z-index: 1;
+}
+.item-6 {
+  top: 72%;
+  left: 23%;
+  height: 15vw;
+  z-index: 1;
+}
+.item-7 {
+  top: 30%;
+  left: 65%;
+  width: 15vw;
+  z-index: 2;
+}
+.item-8 {
+  top: 47%;
+  left: 27%;
+  width: 15vw;
+  z-index: 11;
+}
+.item-9 {
+  top: 0%;
+  left: 0%;
+  width: 15vw;
+  z-index: 2;
+}
+.item-10 {
+  top: 14%;
+  left: 54%;
+  width: 15vw;
+  z-index: 1;
+}
+.item-11 {
+  top: 5%;
+  left: 27%;
+  width: 15vw;
+  z-index: 1;
+}
+.item-12 {
+  top: 70%;
+  left: 75%;
+  height: 15vw;
+  z-index: 1;
+}
