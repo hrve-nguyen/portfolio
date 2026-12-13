@@ -28,7 +28,8 @@ p {
 }
 
 h2 {
-  font-family: Hanken Grotesk;
+  font-family: Saira Condensed;
+  font-weight: 500;
   color: var(--text);
 }
 #content {

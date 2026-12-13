@@ -125,3 +125,7 @@
 #laptop1:hover {
   cursor: pointer;
 }
+
+p {
+  font-family: Hanken Grotesk;
+}

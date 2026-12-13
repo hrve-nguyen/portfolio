@@ -10,7 +10,7 @@
   padding-right: 100px;
   padding-top: 20px;
   padding-bottom: 50px;
-  border: 4px solid #7e1c1c;
+  border: 2px dotted white;
   background-color: #7e1c1c;
 }
 
@@ -53,4 +53,10 @@ ul {
   bottom: 10px;
   user-select: none;
   pointer-events: none;
+}
+
+ul h2 {
+  font-family: Saira Condensed;
+  font-weight: 500;
+  font-size: 2em;
 }
