@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gingham-lamp</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../sidebar/sidebar.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="image-viewer">
+        <img id="image-viewed" src="../../images/summer-photobook/summer-2.png" />
+        <div id="close"></div>
+        <div id="buttons">
+            <div id="next"> > </div>
+            <div id="back">
+                < </div>
+            </div>
+        </div>
+        <div id="sidebar-container"></div>
+        <div id="content">
+            <div id="info-card">
+                <h2 id="heading">Here and There</h2>
+                <p id="materials">65lb cardstock, fabric <br> embroidery thread, book board </p>
+                <p id="description">a photobook of film photos taken throughout the summer, from the mountains of taiwan
+                    to
+                    the steppes of mongolia. bound together via coptic stitching</p>
+            </div>
+            <div id="bottom-right">
+                <img id="summer-gif" src="../../images/summer-photobook/summer-photobook.gif"
+                    class="shrinkToFit transparent" />
+            </div>
+            <div id="photo-grid">
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-1.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-2.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-3.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-4.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-5.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-6.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-7.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-8.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-9.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-10.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-11.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-12.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-13.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-14.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-15.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-16.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-17.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-18.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-19.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-20.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-21.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-22.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-23.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-24.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-25.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-26.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-27.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-28.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-29.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-30.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-31.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-32.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-33.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-34.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-35.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-36.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-37.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-38.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-39.png" />
+                <img class="photo-closeup" src="../../images/summer-photobook/summer-40.png" />
+            </div>
+
+
+        </div>
+    </div>
+    <script>
+        fetch('../sidebar/sidebar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('sidebar-container').innerHTML = data;
+            });
+    </script>
+    <script src="./index.js"></script>
+</body>
+
+</html>

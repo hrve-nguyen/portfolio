@@ -11,6 +11,7 @@
   font-family: Inconsolata;
   position: sticky;
   z-index: 0;
+  padding-top: 5%;
 }
 
 #sidebar-container {
@@ -44,7 +45,7 @@ pre {
   position: absolute;
   z-index: 1;
   font-size: 0.6em;
-  bottom: 10px;
+  bottom: 5px;
   left: 25px;
   color: var(--sidebar-text);
   background-color: transparent;
