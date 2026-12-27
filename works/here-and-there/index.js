@@ -5,6 +5,7 @@ const close = document.querySelector("#close");
 const next = document.querySelector("#next");
 const back = document.querySelector("#back");
 let cur_image = 1;
+let popup_open = false;
 
 for (let i = 0; i < photos.length; i++) {
   photos[i].addEventListener("click", function () {
@@ -12,26 +13,52 @@ for (let i = 0; i < photos.length; i++) {
     popup_image.src =
       "../../images/summer-photobook/summer-" + (i + 1) + ".png";
     cur_image = i + 1;
+    popup_open = true;
   });
 }
 
 close.addEventListener("click", function () {
   popup.style.visibility = "hidden";
+  popup_open = false;
 });
 
-next.addEventListener("click", function () {
+function advanceImage() {
   cur_image += 1;
   cur_image = cur_image % photos.length;
   popup_image.src =
     "../../images/summer-photobook/summer-" + cur_image + ".png";
-});
+}
 
-back.addEventListener("click", function () {
+function regressImage() {
   cur_image -= 1;
   if (cur_image <= 0) {
     cur_image = photos.length;
   }
   popup_image.src =
     "../../images/summer-photobook/summer-" + cur_image + ".png";
-  console.log(cur_image);
-});
+}
+
+next.addEventListener("click", advanceImage);
+
+back.addEventListener("click", regressImage);
+
+function pressKey(event) {
+  let keyBoardKey = event.key;
+
+  if (!popup_open) {
+    return;
+  }
+  switch (true) {
+    case keyBoardKey === "ArrowRight":
+      advanceImage();
+      break;
+    case keyBoardKey === "ArrowLeft":
+      regressImage();
+      break;
+
+    default:
+      return;
+  }
+}
+
+document.onkeydown = pressKey;

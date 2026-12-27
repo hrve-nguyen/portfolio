@@ -112,6 +112,7 @@ h2 {
 
 .photo-closeup:hover {
   transform: translateY(-8px);
+  cursor: zoom-in;
 }
 
 #image-viewer {
@@ -157,6 +158,7 @@ h2 {
 
 #close:hover {
   background-color: var(--text);
+  cursor: pointer;
 }
 
 #close:hover::after {
@@ -178,6 +180,7 @@ h2 {
 #back:hover {
   background-color: var(--text);
   color: black;
+  cursor: pointer;
 }
 
 #next,
