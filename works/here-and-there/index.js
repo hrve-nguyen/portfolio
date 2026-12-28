@@ -62,3 +62,30 @@ function pressKey(event) {
 }
 
 document.onkeydown = pressKey;
+
+const loaded = {};
+
+function fullPath(n) {
+  return "../../images/summer-photobook/large/summer-" + n + ".webp";
+}
+
+function preload(n) {
+  if (!loaded[n]) {
+    loaded[n] = new Image();
+    loaded[n].src = fullPath(n);
+  }
+  return loaded[n];
+}
+
+function showSharp(n) {
+  popup_image.src = photos[n - 1].src;
+  preload(n)
+    .decode()
+    .then(() => {
+      if (cur_image === n) popup_image.src = fullPath(n);
+    })
+    .catch(() => {});
+
+  preload((n % photos.length) + 1);
+  preload(((n - 2 + photos.length) % photos.length) + 1);
+}
