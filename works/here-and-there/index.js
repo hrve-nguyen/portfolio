@@ -50,10 +50,10 @@ function pressKey(event) {
   }
   switch (true) {
     case keyBoardKey === "ArrowRight":
-      advanceImage();
+      advanceImage;
       break;
     case keyBoardKey === "ArrowLeft":
-      regressImage();
+      regressImage;
       break;
 
     default:
