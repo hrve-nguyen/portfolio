@@ -25,6 +25,7 @@ html {
 
 .content a:hover {
   text-decoration: underline;
+  cursor: pointer !important;
 }
 
 .content h1 {
@@ -69,6 +70,7 @@ html {
 .proj-card:hover {
   transform: translateX(10px);
   text-decoration: none !important;
+  cursor: pointer !important;
 }
 
 .proj-card h2 {
