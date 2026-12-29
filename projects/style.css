@@ -14,8 +14,7 @@ html {
   position: fixed;
   bottom: 1;
   color: rgb(42, 42, 69);
-  width: 100%;
-  padding: 20px;
+  padding: 30px;
 }
 
 .content a {
@@ -30,13 +29,12 @@ html {
 
 .content h1 {
   letter-spacing: 0.5rem;
-  padding-left: 3.5rem;
-}
-
-.text {
-  padding-left: 4.5rem;
-  padding-top: 10px;
-  font-size: 1rem;
+  margin-left: 20px;
+  font-family: "Courier New", Courier, monospace;
+  display: inline;
+  background-color: white;
+  padding: 15px;
+  border: 2px black solid;
 }
 
 #couch {
@@ -45,4 +43,45 @@ html {
   background-position: center;
   height: 100vh;
   background-color: white;
+}
+
+.text {
+  margin-top: 40px;
+  margin-left: 30px;
+}
+.proj-card {
+  background-color: white;
+  margin: 10px;
+  border: 2px black solid;
+  padding: 10px;
+  display: block;
+  float: left;
+  clear: left;
+  width: 100%;
+  text-decoration: none !important;
+}
+
+.proj-card p {
+  padding-left: 10px;
+  text-decoration: none !important;
+}
+
+.proj-card:hover {
+  transform: translateX(10px);
+  text-decoration: none !important;
+}
+
+.proj-card h2 {
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: none !important;
+}
+
+.proj-card:last-child {
+  width: 50%;
+}
+
+#susan-kare {
+  margin-left: 30px;
+  margin-top: 10px;
+  width: 75%;
 }
