@@ -9,9 +9,8 @@
   height: 100vh;
   background-color: var(--sidebar-bg, var(--cream));
   font-family: Inconsolata;
-  position: sticky;
+  position: fixed;
   z-index: 0;
-  padding-top: 5%;
 }
 
 #sidebar-container {
@@ -20,11 +19,15 @@
 
 #sidebar-list {
   list-style-type: none;
+  padding-top: 20px;
 }
 
 #sidebar-list li {
   padding-top: 10px;
   font-weight: bold;
+  z-index: 1;
+  width: 75%;
+  padding-left: 5px;
 }
 
 #sidebar-list li:hover {
@@ -34,6 +37,11 @@
 #sidebar-list li a {
   text-decoration: none;
   color: var(--sidebar-text, var(--cream));
+  border: 1px solid var(--sidebar-text);
+  padding-left: 10px;
+  padding-right: 10px;
+
+  font-size: 1em;
 }
 
 #sidebar-list li a:hover {
