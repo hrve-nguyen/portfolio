@@ -34,8 +34,9 @@ html {
   font-family: "Courier New", Courier, monospace;
   display: inline;
   background-color: white;
-  padding: 15px;
+  padding: 10px;
   border: 2px black solid;
+  font-size: 1em;
 }
 
 #couch {
@@ -68,7 +69,7 @@ html {
 }
 
 .proj-card:hover {
-  transform: translateX(10px);
+  transform: translateX(5px);
   text-decoration: none !important;
   cursor: pointer !important;
 }
