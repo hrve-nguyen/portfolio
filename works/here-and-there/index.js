@@ -11,7 +11,7 @@ for (let i = 0; i < photos.length; i++) {
   photos[i].addEventListener("click", function () {
     popup.style.visibility = "visible";
     popup_image.src =
-      "../../images/summer-photobook/summer-" + (i + 1) + ".png";
+      "../../images/summer-photobook/large/summer-" + (i + 1) + ".webp";
     cur_image = i + 1;
     popup_open = true;
   });
@@ -26,7 +26,7 @@ function advanceImage() {
   cur_image += 1;
   cur_image = cur_image % photos.length;
   popup_image.src =
-    "../../images/summer-photobook/summer-" + cur_image + ".png";
+    "../../images/summer-photobook/large/summer-" + cur_image + ".webp";
 }
 
 function regressImage() {
@@ -35,7 +35,7 @@ function regressImage() {
     cur_image = photos.length;
   }
   popup_image.src =
-    "../../images/summer-photobook/summer-" + cur_image + ".png";
+    "../../images/summer-photobook/large/summer-" + cur_image + ".webp";
 }
 
 next.addEventListener("click", advanceImage);

@@ -5,12 +5,12 @@
 }
 
 .sidebar {
-  width: 100%;
+  width: 20%;
   height: 100vh;
   background-color: var(--sidebar-bg, var(--cream));
   font-family: Inconsolata;
   position: fixed;
-  z-index: 0;
+  z-index: 1;
 }
 
 #sidebar-container {
@@ -63,4 +63,15 @@ pre {
 #content {
   position: relative;
   z-index: 1;
+}
+
+.main-elems {
+  margin-top: 10px;
+  background-color: var(--sidebar-text);
+  color: var(--sidebar-bg) !important;
+}
+
+.main-elems:hover {
+  color: var(--sidebar-text) !important;
+  background-color: var(--sidebar-bg) !important;
 }
