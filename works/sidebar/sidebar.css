@@ -63,6 +63,7 @@ pre {
 #content {
   position: relative;
   z-index: 1;
+  background-color: var(--sidebar-bg);
 }
 
 .main-elems {
